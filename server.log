@@ -1,0 +1,19 @@
+
+> arcfx-payments-ui@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.0 (Turbopack)
+   - Local:        http://localhost:3002
+   - Network:      http://192.168.1.108:3002
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 403ms
+ GET /payslips 200 in 1749ms (compile: 1559ms, render: 190ms)
+ GET /audit 200 in 1762ms (compile: 1522ms, render: 240ms)
+ GET / 200 in 788ms (compile: 673ms, render: 115ms)
+ GET /financials 200 in 274ms (compile: 263ms, render: 11ms)
+   Reload env: .env.local
+   Reload env: .env.local
+   Reload env: .env.local
+   Reload env: .env.local
